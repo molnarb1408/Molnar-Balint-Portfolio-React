@@ -6,7 +6,14 @@ export default function LanguageSwitcher() {
   const active = (i18n.resolvedLanguage ?? "hu") as AppLanguage;
 
   return (
-    <div className="lang-switch" role="group" aria-label={t("language.label")}>
+    <div
+      className="lang-switch"
+      role="group"
+      aria-label={t("language.label")}
+      data-active={active}
+    >
+      {/* Sliding highlight: moved with a CSS transform based on data-active */}
+      <span className="lang-switch-thumb" aria-hidden="true" />
       {SUPPORTED_LANGUAGES.map((code) => (
         <button
           key={code}
