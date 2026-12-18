@@ -1,5 +1,7 @@
 import { bigProjects } from "../portfolio.tsx";
 import { Fade } from "react-awesome-reveal";
+import type { ParseKeys } from "i18next";
+import { useTranslation } from "react-i18next";
 import { useStyle } from "../hooks/useStyle.tsx";
 
 export default function StartupProject() {
@@ -11,6 +13,7 @@ export default function StartupProject() {
     win?.focus();
   }
 
+  const { t } = useTranslation();
   const { isDark } = useStyle();
   if (!bigProjects.display) {
     return null;
@@ -19,7 +22,7 @@ export default function StartupProject() {
     <Fade direction="up" duration={800} triggerOnce>
       <div className="main" id="projects">
         <div>
-          <h1 className="skills-heading">{bigProjects.title}</h1>
+          <h1 className="skills-heading">{t("projects.title")}</h1>
           <p
             className={
               isDark
@@ -27,14 +30,14 @@ export default function StartupProject() {
                 : "subTitle project-subtitle"
             }
           >
-            {bigProjects.subtitle}
+            {t("projects.subtitle")}
           </p>
 
           <div className="projects-container">
-            {bigProjects.projects.map((project, i) => {
+            {bigProjects.projects.map((project) => {
               return (
                 <div
-                  key={i}
+                  key={project.id}
                   className={
                     isDark
                       ? "dark-mode project-card project-card-dark"
@@ -61,20 +64,20 @@ export default function StartupProject() {
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
                       }
                     >
-                      {project.projectDesc}
+                      {t(`projects.items.${project.id}.desc`)}
                     </p>
                     {project.footerLink ? (
                       <div className="project-card-footer">
-                        {project.footerLink.map((link, i) => {
+                        {project.footerLink.map((link) => {
                           return (
                             <span
-                              key={i}
+                              key={link.id}
                               className={
                                 isDark ? "dark-mode project-tag" : "project-tag"
                               }
                               onClick={() => openUrlInNewTab(link.url)}
                             >
-                              {link.name}
+                              {t(`projects.items.${project.id}.links.${link.id}` as ParseKeys)}
                             </span>
                           );
                         })}

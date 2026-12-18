@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "title": "Molnár Bálint - Portfolió",
+    "description": "Molnár Bálint személyes portfolió oldala",
+    "ogDescription": "Molnár Bálint portfolió oldala"
+  },
+  "person": {
+    "name": "Molnár Bálint"
+  },
+  "language": {
+    "label": "Nyelv",
+    "hu": "Magyar",
+    "en": "English"
+  },
+  "ui": {
+    "goToTop": "Ugrás a tetejére"
+  },
+  "nav": {
+    "skills": "Képességeim",
+    "experience": "Munka Tapasztalat",
+    "achievements": "Eredmények",
+    "resume": "Önéletrajz",
+    "github": "Github",
+    "contact": "Elérhetőségem"
+  },
+  "greeting": {
+    "title": "Üdv, Bálint vagyok!",
+    "subTitle": "A nevem Molnár Bálint, köszöntelek a portfólióoldalamon! Precíz és elkötelezett fejlesztőként dolgozom, aki szívesen vállal felelősséget egy projekt teljes életciklusáért, a tervezéstől a végleges megjelenésig. Frontend oldalon magabiztosan mozgok HTML, CSS, Bootstrap, JavaScript, Angular, React és Vite technológiákban, backend és adatkezelés terén pedig Java, Swing, JavaFX, Maven, Python, valamint SQL és NoSQL adatbázisok jelentik az eszköztáramat. Emellett több éves gyakorlati tapasztalattal rendelkezem indie videójáték-fejlesztés terén is (Python/Ren'Py, Godot), ahol a teljes fejlesztési folyamatot végigvittem a koncepciótól egészen a Steamen és itch.io-n történő megjelenésig.",
+    "contactButton": "elérhetőségem",
+    "resumeHu": "Önéletrajz HU",
+    "resumeEn": "Önéletrajz EN"
+  },
+  "skills": {
+    "title": "Képességeim:",
+    "subTitle": "Fejlesztőként kiemelten fontosnak tartom a folyamatos tanulást és az alkalmazkodóképességet. Ennek bizonyítására egy számomra új technológiát, a React + Vite-ot választottam ehhez a portfólióoldalhoz, megmutatva, hogy nyitott vagyok az új eszközök gyors elsajátítására és a folyamatos önfejlesztésre.",
+    "items": [
+      "⚡ Modern UI/UX felületek tervezése, optimalizálása",
+      "⚡ SEO optimalizáció implementálása, weboldalak számára",
+      "⚡ Java applikációk tervezése, fejlesztése",
+      "⚡ Adatbázis kezelés, SQL - NoSQL technologiák segítségével",
+      "⚡ Komplex, reszponzív UI/UX rendszerek tervezése videójátékokhoz"
+    ]
+  },
+  "stack": {
+    "title": "Fejlesztői ismeretek",
+    "items": {
+      "frontend": "Frontend/Tervezés",
+      "backend": "Backend",
+      "programming": "Programming"
+    }
+  },
+  "education": {
+    "title": "Tanulmányok",
+    "items": {
+      "pte": {
+        "schoolName": "Pécsi Tudományegyetem",
+        "subHeader": "Pénzügy és számvitel",
+        "duration": "2019 Szeptember - 2022 Június",
+        "desc": "MNB Kiválósági ösztöndíj nyertese",
+        "bullets": [
+          "Kiemelkedő, jeles eredménnyel elvégzett alapképzés"
+        ]
+      },
+      "jurideco": {
+        "schoolName": "Pécsi Tudományegyetem - JURIDECO Zrt.",
+        "subHeader": "Vállalkozási mérlegképes könyvelő",
+        "duration": "2019 Szeptember - 2022 Június",
+        "desc": "Egyetem elvégzése közben, sikeresen megszerzett Vállalkozási mérlegképes könyvelő végzettség",
+        "bullets": [
+          "Hivatalos, Vállalkozási mérlegképes könyvelő bizonyítvány"
+        ]
+      },
+      "tinodi": {
+        "schoolName": "Sárvári Tinódi Gimnázium",
+        "subHeader": "ECL: Felsőfokú Angol C1 komplex",
+        "duration": "2019 November",
+        "desc": "Felsőfokú Angol C1 komplex nyelvvizsga megszerzése",
+        "bullets": [
+          "European Consortium for the Certificate of Attainment in Modern Languages (ECL), English C1 komplex nyelvvizsga"
+        ]
+      },
+      "savaria": {
+        "schoolName": "Vas Megyei SZC Savaria Technikum",
+        "subHeader": "OKJ: Logisztikai Ügyintéző + Érettségi",
+        "duration": "2014 Szeptember - 2019 Május",
+        "desc": "Logisztikai ügyintéző OKJ-s és kereskedelmi ismeretek szakképesítés megszerzése",
+        "bullets": [
+          "Jeles eredménnyel letett érettségi és kiemelkedő (5*) eredménnyel megszerzett OKJ-s szakképesítés"
+        ]
+      }
+    }
+  },
+  "experience": {
+    "title": "Munka Tapasztalat",
+    "items": {
+      "aphyra": {
+        "role": "Szoftverfejlesztő",
+        "date": "2025 Január – 2026 Augusztus",
+        "desc": "Teljes értékű indie videójáték fejlesztése, önálló fejlesztői szerepben, a teljes fejlesztési életciklus lefedésével.",
+        "bullets": [
+          "Fejlesztés, tesztelés, hibajavítás, buildelés, lokalizáció pipeline kezelése",
+          "CI/CD Pipeline kialakítása és karbantartása",
+          "Komplex, reszponzív, játékosbarát UI/UX rendszerek tervezése",
+          "UI-, state-management-, input-, transition-, audio- és timing megvalósítása",
+          "Moduláris, karbantartható kód, reusable komponensek, naming convention",
+          "Multimédiás pipeline kezelése (képek, animációk, hangok, videók)",
+          "Cross-platform szemlélet PC / Mobile és Steam Deck -re optimalizálás",
+          "A/B tesztelés és felhasználói visszajelzések alapján történő iteráció"
+        ]
+      },
+      "greensense": {
+        "role": "Vállalati (full-stack) weblap készítés",
+        "date": "2024 Július – 2025 Április",
+        "desc": "A GreenSense Consulting megbízásából elkészítettem a hívatalos 'GreenSense.hu' weblapot.",
+        "bullets": [
+          "Technológiák (Stack): HTML5, CSS3, Bootstrap, JavaScript, PHP, Hosting: RackForest",
+          "Informatív, modern sztenderdeknek megfelelő design",
+          "Egyértelmű vizuális hierarchia",
+          "Reszponzív, mobilbarát design",
+          "Optimalizált képek (WebP)",
+          "Következetes színpaletta, tipográfia és spacing",
+          "Gyors initial page load",
+          "Contact / lead formok",
+          "SEO optimalizáció",
+          "A/B tesztelés",
+          "Egyedi szerverkonfigurációt végeztem a stabil és gyors működés érdekében"
+        ]
+      },
+      "autoliv": {
+        "role": "Logisztikai Szakértő",
+        "date": "2024-01 – 2024-05",
+        "desc": "Logisztikai szakértőként dolgoztam az Autoliv Kft. sopronkövesdi telephelyén, az autóipari beszállítói szektorban.",
+        "bullets": [
+          "Bizonyított képesség a gyors tanulásra és az új helyzetekhez való alkalmazkodásra",
+          "Kiváló kommunikációs készségek, szóban és írásban egyaránt"
+        ]
+      },
+      "provertha": {
+        "role": "Eszkalációs Menedzser (logisztika - autóipar)",
+        "date": "2023-04 – 2023-12",
+        "desc": "Automotive - Logisztika területén töltöttem be menedzseri munkakört.",
+        "bullets": [
+          "Növeltem a teljesítményt a napi tevékenységek nyomon követésével és a csapattagok mentorálásával.",
+          "Számos feladatot sikeresen elvégeztem a meghatározott határidőkön belül.",
+          "Javítottam az ügyfél-elégedettséget a viták gyors rendezésével, a folyamatos kommunikációval és a magas színvonalú szolgáltatás biztosításával."
+        ]
+      },
+      "ey": {
+        "role": "Junior Adótanácsadó",
+        "date": "2022-12 – 2023-03",
+        "desc": "Junior Adótanácsadó munkakört töltöttem be a pénzügyi-szolgáltatói szektor 'BIG4' egyik meghatározó multinacionális vállalkozásánál.",
+        "bullets": [
+          "Figyelemmel kísértem a projekteket, hogy megfeleljenek a jogi és szabályozási előírásoknak.",
+          "Részletes jelentéseket készítettem a megfelelési mutatókról, tájékoztatva a felsővezetést a főbb trendekről és a javításra szoruló területekről."
+        ]
+      },
+      "proitcon": {
+        "role": "Pénzügyi specialista (Egyetemi munka)",
+        "date": "2022-01 – 2022-09",
+        "desc": "Egyetemi munka keretében pénzügyi specialistaként vettem részt cégek közötti projektek megvalósításában.",
+        "bullets": [
+          "Együttműködtem különböző cégek szakembereivel a projektek céljainak időben és költségkereten belüli eléréséhez.",
+          "Növeltem az ügyfél-elégedettséget proaktív problémamegoldással és hatékony panaszkezeléssel.",
+          "Aktívan hozzájárultam a kapcsolatiháló bővítéséhez a rendelkezésre álló közösségi médiaplatformokon."
+        ]
+      },
+      "flex": {
+        "role": "Interpreter – Angol tolmács (Diák munka)",
+        "date": "2019-05 – 2019-08",
+        "desc": "Diákmunka keretében angol tolmácsként segítettem az üzleti partnerek közötti kommunikációt.",
+        "bullets": [
+          "Lehetővé tettem az üzleti partnerek közötti egyértelmű kommunikációt a bonyolult technikai zsargon közérthető nyelvezetre fordításával.",
+          "Javítottam az ügyfélkommunikációt pontos és időben történő tolmácsolási szolgáltatásokkal megbeszélések és konferenciák során."
+        ]
+      },
+      "galambos": {
+        "role": "Logisztikai ügyintéző (Gyakornok)",
+        "date": "2017-09 – 2018-06",
+        "desc": "Gyakornokként logisztikai ügyintézői feladatokat láttam el a vépi telephelyen.",
+        "bullets": [
+          "Részletes nyilvántartást vezettem a szállítmányokról, nyomon követve azok előrehaladását a rendelés leadásától a végső kézbesítésig."
+        ]
+      },
+      "saga": {
+        "role": "Logisztikai ügyintéző (Gyakornok)",
+        "date": "2016-06 – 2016-08",
+        "desc": "Gyakornokként raktárszervezési feladatokban vettem részt a sárvári telephelyen.",
+        "bullets": [
+          "A raktárszerveződés javításával foglalkoztam, egyértelmű címkézési rendszer és hatékony tárolási elrendezés fenntartásával."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "title": "Nagyobb Projekjeim",
+    "subtitle": "NÉHÁNY CÉGEK ÁLTAL MEGRENDELT, ILLETVE SAJÁT KÉSZÍTÉSŰ PROJECT",
+    "items": {
+      "fmd": {
+        "desc": "Vizuális novella az Aphyra Games kiadásában, Python / Ren'Py motorral fejlesztve, Steamen és itch.io-n elérhető. Teljes körű fejlesztői szerepet töltöttem be, és emellett megvalósítottam: Story, Gameplay, UI/UX, Graphic/Visual design, Composer, Marketing, Social Media, CI/CD stb. Végigvezettem a release-folyamatot, optimalizáltam a több ezer elemből álló képi asset pipeline-t, illetve elláttam a márka- és megjelenés-menedzsmentet (press kit, arculati útmutató). A játék megjelent többek közt a 80.lv magazinban is.",
+        "links": {
+          "website": "Website",
+          "steam": "Steam",
+          "itch": "Itch.io"
+        }
+      },
+      "greensense": {
+        "desc": "A GreenSense Consulting tréningeket, workshopokat, előadásokat és egyéb programokat kínál fenntarthatósági és ESG témákban. A cég elkötelezett abban, hogy a fenntarthatóságot a vállalati kultúra szerves részévé tegye. Céljuk, hogy segítsék partnereiket az ESG céljaik és vállalásaik elérésében. Ennek a célnak a nevében készült el egy lehető legjobban a fenntarthatóságra koncentráló weboldal.",
+        "links": {
+          "website": "Weboldal Megnyítása"
+        }
+      },
+      "bossRush": {
+        "desc": "Az első nagyobb projektemet Angular-ban valósítottam meg, amely egy körökre osztott játék volt. A kódot teljes mértékben magam írtam, és én terveztem meg az egyszerűbb architektúrát, beleértve a komponensek kapcsolatait és a játék háttérlogikáját. Ezt a projektet mindössze négy hónappal azután készítettem el, hogy elkezdtem programozni életemben először. Bár a kód sok refaktorálást igényel, büszke vagyok rá, hogy képes voltam egy összetettebb projektet létrehozni.",
+        "links": {
+          "play": "Játék Indítása"
+        }
+      }
+    }
+  },
+  "achievements": {
+    "title": "Eredmények és Bizonyítványok 🏆 ",
+    "subtitle": "Achievementek, Bizonyítványok, Díjak amiket elértem, és büszke vagyok rájuk!",
+    "items": {
+      "mnb": {
+        "title": "Magyar Nemzeti Bank - Kiválósági ösztöndíj",
+        "subtitle": "Sikeresen megszerzett MNB kíválósági ösztöndíj, kiemelkedő tanulmányi teljesítményért!",
+        "links": {
+          "scholarship": "Ösztöndíj",
+          "call": "Felhívás"
+        }
+      },
+      "ruanderFrontend": {
+        "title": "Ruander - Frontend fejlesztő",
+        "subtitle": "Sikeresen elvégzett Frontend fejlesztői képzés, kiemelkedő 5* eredménnyel!",
+        "links": {
+          "call": "Felhívás"
+        }
+      },
+      "ruanderBackend": {
+        "title": "Ruander - Backend fejlesztő",
+        "subtitle": "Sikeresen elvégzett Java Backend fejlesztői képzés, kiemelkedő 5* eredménnyel!!",
+        "links": {
+          "call": "Felhívás"
+        }
+      }
+    }
+  },
+  "github": {
+    "title": "GitHub - Publikus Prejectek",
+    "moreProjects": "További Projektek"
+  },
+  "resume": {
+    "title": "Önéletrajz",
+    "subtitle": "Töltsd az önéletrajzom!"
+  },
+  "contact": {
+    "title": "Elérhetőségem ☎️",
+    "profileTitle": "Elérhetőségem",
+    "subtitle": "Bármilyen project, munka lehetőség vagy egyéb kérdés esetén keres bátran!",
+    "openToWork": "Nyitott állás ajánlatokra: {{answer}}",
+    "yes": "Igen!",
+    "no": "Nem!"
+  },
+  "footer": {
+    "rights": "© {{year}} $t(person.name) – Minden jog fenntartva."
+  }
+}

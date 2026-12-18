@@ -9,6 +9,7 @@ A personal one-page portfolio site built to showcase skills, work experience, an
 - **React 19** + **TypeScript**
 - **Vite 8** — dev server & build tool
 - **Native CSS** — component, container, and shared styles consolidated under `src/styles/` (fully migrated from SCSS)
+- **i18next + react-i18next** — Hungarian / English localization
 - **react-awesome-reveal** — scroll animations
 - **lottie-react** — Lottie animations
 - **GitHub GraphQL API** — pulls pinned repos & profile data at build/runtime (`fetch.js`)
@@ -21,6 +22,7 @@ npm run dev       # start dev server
 npm run build     # production build → ./build
 npm run preview   # preview the production build locally
 npm run lint      # run ESLint
+npm run i18n:check # verify hu/en locale files have identical keys (also runs before build)
 ```
 
 ## Project Structure
@@ -35,7 +37,13 @@ react-portfolio/
 ├── src/
 │   ├── App.tsx / App.css
 │   ├── index.tsx / index.css
-│   ├── portfolio.tsx
+│   ├── portfolio.tsx            # language-neutral config (flags, links, logos, ids)
+│   ├── i18n/
+│   │   ├── index.ts             # i18next setup, language detection, <html lang>/meta sync
+│   │   ├── i18next.d.ts         # type-safe translation keys
+│   │   └── locales/
+│   │       ├── hu.json          # Hungarian (source of truth)
+│   │       └── en.json          # English
 │   ├── utils.tsx
 │   ├── vite-env.d.ts
 │   ├── assets/
@@ -52,6 +60,7 @@ react-portfolio/
 │   │   ├── GithubProfileCard.tsx
 │   │   ├── GithubRepoCard.tsx
 │   │   ├── Header.tsx
+│   │   ├── LanguageSwitcher.tsx
 │   │   ├── SocialMedia.tsx
 │   │   ├── SoftwareSkill.tsx
 │   │   ├── TalkCard.tsx
@@ -92,6 +101,8 @@ react-portfolio/
 │       ├── GithubRepo.types.ts
 │       ├── StyleContextType.ts
 │       └── TalkCard.types.ts
+├── scripts/
+│   └── check-locales.mjs         # locale key-parity check
 ├── Dockerfile
 ├── fetch.js                      # GitHub GraphQL + Medium RSS
 ├── index.html
@@ -102,7 +113,18 @@ react-portfolio/
 └── eslint.config.js
 ```
 
-Section content (text, links, images, skills, work experience, etc.) is configured centrally in `src/portfolio.tsx` — no need to touch component code to update the content.
+Language-neutral section configuration (which sections are shown, links, images, logos, colors) lives in `src/portfolio.tsx`. All visible text lives in the locale files under `src/i18n/locales/` — no need to touch component code to update the content.
+
+## Localization (HU / EN)
+
+The site is localized with [i18next](https://www.i18next.com/) and [react-i18next](https://react.i18next.com/). The **HU | EN** switch is in the header.
+
+- **Language choice:** `?lng=en` in the URL → the visitor's saved choice (`localStorage`, key `lang`) → the browser language. Anything unsupported falls back to Hungarian. `<html lang>`, the tab title and the SEO / Open Graph meta tags follow the active language.
+- **Editing text:** change the string in `src/i18n/locales/hu.json` and `en.json`. Repeated items (jobs, schools, projects, achievements) are keyed by an `id`, e.g. `experience.items.aphyra.desc`, and linked to their logo / color / URL entry in `src/portfolio.tsx` by that same `id`.
+- **Adding an entry:** add the `id` + non-text data to `portfolio.tsx`, then add the same `id` block to **both** locale files.
+- **Safety nets:** `hu.json` defines the key shape; a key missing from `en.json` is a TypeScript error, and `npm run i18n:check` (run automatically before `npm run build`) fails on missing, extra or empty keys. `t("...")` keys are type-checked.
+- **Adding a language:** create `src/i18n/locales/<code>.json` with the same keys, register it in `src/i18n/index.ts` (`SUPPORTED_LANGUAGES` and `resources`) and add its name under `language.<code>` in every locale file.
+- **Not translated:** GitHub repository descriptions and the profile bio come from the GitHub API (`public/profile.json`); the CV PDFs are separate files (HU / EN buttons).
 
 ## Deployment
 
@@ -119,6 +141,16 @@ Deployed automatically via Netlify on push to `main`. Node version is pinned via
 # Changelog
 
 All notable changes to this project are documented in this file.
+
+## [Unreleased]
+
+### Added
+- Hungarian / English localization with i18next + react-i18next (`src/i18n/`), including a **HU | EN** language switch in the header, automatic language detection with a persisted choice, and `<html lang>` / title / meta sync.
+- Full English translation of the site (`src/i18n/locales/en.json`).
+- `npm run i18n:check` locale key-parity check, run before every build.
+
+### Changed
+- All visible text moved from `portfolio.tsx` and the components into `src/i18n/locales/hu.json`; `portfolio.tsx` now only holds language-neutral configuration.
 
 ## [0.4.4] - 2026-09-02
 
