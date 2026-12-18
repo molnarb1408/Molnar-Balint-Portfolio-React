@@ -1,4 +1,5 @@
 import { Fade } from "react-awesome-reveal";
+import { useTranslation } from "react-i18next";
 import landingPerson from "../assets/lottie/landingPerson.json";
 import DisplayLottie from "../components/DisplayLottie.tsx";
 import SocialMedia from "../components/SocialMedia.tsx";
@@ -9,6 +10,7 @@ import CV_hu from '../assets/cv/CV_Molnar_Balint_HU.pdf';
 import CV_en from '../assets/cv/CV_Molnar_Balint_EN.pdf';
 
 export default function Greeting() {
+  const { t } = useTranslation();
   const { isDark } = useStyle();
 
   if (!greeting.displayGreeting) {
@@ -24,7 +26,7 @@ export default function Greeting() {
               <h1
                 className={isDark ? "dark-mode greeting-text" : "greeting-text"}
               >
-                {greeting.title}{" "}
+                {t("greeting.title")}{" "}
                 <span className="wave-emoji">{"👋"}</span>
               </h1>
               <p
@@ -34,22 +36,22 @@ export default function Greeting() {
                     : "greeting-text-p subTitle"
                 }
               >
-                {greeting.subTitle}
+                {t("greeting.subTitle")}
               </p>
               <div id="resume" className="empty-div"></div>
               <SocialMedia />
               <div className="button-greeting-div">
-                <Button text="elérhetőségem" href="#contact" className={undefined} newTab={undefined} isDownload={undefined} downloadFile={undefined} />
+                <Button text={t("greeting.contactButton")} href="#contact" className={undefined} newTab={undefined} isDownload={undefined} downloadFile={undefined} />
                 {greeting.resumeLink && (
                   <Button
-                    text="Önéletrajz HU"
+                    text={t("greeting.resumeHu")}
                     href={CV_hu}
                     isDownload
                     downloadFile="CV_Molnar_Balint_HU.pdf" className={undefined} newTab={undefined} />
                 )}
                 {greeting.resumeLink && (
                   <Button
-                    text="Önéletrajz EN"
+                    text={t("greeting.resumeEn")}
                     href={CV_en}
                     isDownload
                     downloadFile="CV_Molnar_Balint_EN.pdf" className={undefined} newTab={undefined} />

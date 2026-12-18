@@ -46,6 +46,67 @@
     background-color: var(--header-hover-bg);
 }
 
+/* Language switcher (HU | EN) */
+.header li.lang-switch-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+.lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--button-color);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.lang-switch-btn {
+    appearance: none;
+    border: 0;
+    margin: 0;
+    padding: 6px 12px;
+    background: transparent;
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.85em;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch-btn:hover {
+    background-color: var(--header-hover-bg);
+}
+
+.lang-switch-btn:focus-visible {
+    outline: 2px solid var(--button-color);
+    outline-offset: -2px;
+}
+
+.lang-switch-btn[aria-pressed="true"],
+.lang-switch-btn[aria-pressed="true"]:hover {
+    background-color: var(--button-color);
+    color: var(--text-color-dark);
+}
+
+.dark-menu .lang-switch {
+    border-color: var(--text-color-dark);
+}
+
+.dark-menu .lang-switch-btn {
+    color: var(--text-color-dark);
+}
+
+.dark-menu .lang-switch-btn:hover {
+    background-color: var(--button-color);
+}
+
+.dark-menu .lang-switch-btn:focus-visible {
+    outline-color: var(--text-color-dark);
+}
+
 .header .logo {
     display: block;
     flex: none;

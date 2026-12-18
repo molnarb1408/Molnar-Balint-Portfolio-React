@@ -1,27 +1,29 @@
+import { useTranslation } from "react-i18next";
 import ExperienceCard from "../components/ExperienceCard.tsx";
 import { workExperiences } from "../portfolio.tsx";
 import { Fade } from "react-awesome-reveal";
 
 export default function WorkExperience() {
+  const { t } = useTranslation();
   if (workExperiences.display) {
     return (
       <div id="experience">
         <Fade direction="up" duration={800} triggerOnce>
           <div className="experience-container" id="workExperience">
             <div>
-              <h1 className="experience-heading">Munka Tapasztalat</h1>
+              <h1 className="experience-heading">{t("experience.title")}</h1>
               <div className="experience-cards-div">
-                {workExperiences.experience.map((card, i) => {
+                {workExperiences.experience.map((card) => {
                   return (
                     <ExperienceCard
-                      key={i}
+                      key={card.id}
                       cardInfo={{
                         company: card.company,
-                        desc: card.desc,
-                        date: card.date,
+                        desc: t(`experience.items.${card.id}.desc`),
+                        date: t(`experience.items.${card.id}.date`),
                         companylogo: card.companylogo,
-                        role: card.role,
-                        descBullets: card.descBullets,
+                        role: t(`experience.items.${card.id}.role`),
+                        descBullets: t(`experience.items.${card.id}.bullets`, { returnObjects: true }),
                       }}
                       backgroundColor={card.backgroundColor}
                     />

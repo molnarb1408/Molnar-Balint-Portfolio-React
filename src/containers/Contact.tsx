@@ -1,4 +1,5 @@
 import { Fade } from "react-awesome-reveal";
+import { useTranslation } from "react-i18next";
 import { illustration, contactInfo } from "../portfolio.tsx";
 import { useStyle } from "../hooks/useStyle.tsx";
 import SocialMedia from "../components/SocialMedia.tsx";
@@ -6,13 +7,14 @@ import email from "../assets/lottie/email.json";
 import DisplayLottie from "../components/DisplayLottie.tsx";
 
 export default function Contact() {
+  const { t } = useTranslation();
   const { isDark } = useStyle();
   return (
     <Fade direction="up" duration={800} triggerOnce>
       <div className="main contact-margin-top" id="contact">
         <div className="contact-div-main">
           <div className="contact-header">
-            <h1 className="heading contact-title">{contactInfo.title}</h1>
+            <h1 className="heading contact-title">{t("contact.title")}</h1>
             <p
               className={
                 isDark
@@ -20,7 +22,7 @@ export default function Contact() {
                   : "subTitle contact-subtitle"
               }
             >
-              {contactInfo.subtitle}
+              {t("contact.subtitle")}
             </p>
             <div
               className={

@@ -1,4 +1,5 @@
 import { Fade } from "react-awesome-reveal";
+import { useTranslation } from "react-i18next";
 import { illustration, skillsSection } from "../portfolio.tsx";
 import { useStyle } from "../hooks/useStyle.tsx";
 import SoftwareSkill from "../components/SoftwareSkill.tsx";
@@ -7,7 +8,9 @@ import DisplayLottie from "../components/DisplayLottie.tsx";
 
 
 export default function Skills() {
+  const { t } = useTranslation();
   const { isDark } = useStyle();
+  const skillItems = t("skills.items", { returnObjects: true });
   if (!skillsSection.display) {
     return null;
   }
@@ -31,7 +34,7 @@ export default function Skills() {
             <h1
               className={isDark ? "dark-mode skills-heading" : "skills-heading"}
             >
-              {skillsSection.title}{" "}
+              {t("skills.title")}{" "}
             </h1>
             <p
               className={
@@ -40,11 +43,11 @@ export default function Skills() {
                   : "subTitle skills-text-subtitle"
               }
             >
-              {skillsSection.subTitle}
+              {t("skills.subTitle")}
             </p>
             <SoftwareSkill />
             <div>
-              {skillsSection.skills.map((skills, i) => {
+              {skillItems.map((skills, i) => {
                 return (
                   <p
                     key={i}

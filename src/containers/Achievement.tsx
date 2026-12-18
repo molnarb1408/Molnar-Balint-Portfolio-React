@@ -1,9 +1,12 @@
+import type { ParseKeys } from "i18next";
 import { Fade } from "react-awesome-reveal";
+import { useTranslation } from "react-i18next";
 import { achievementSection } from "../portfolio.tsx";
 import { useStyle } from "../hooks/useStyle.tsx";
 import AchievementCard from "../components/AchievementCard.tsx";
 
 export default function Achievement() {
+  const { t } = useTranslation();
   const { isDark } = useStyle();
   if (!achievementSection.display) {
     return null;
@@ -20,7 +23,7 @@ export default function Achievement() {
                   : "heading achievement-heading"
               }
             >
-              {achievementSection.title}
+              {t("achievements.title")}
             </h1>
             <p
               className={
@@ -29,20 +32,23 @@ export default function Achievement() {
                   : "subTitle achievement-subtitle"
               }
             >
-              {achievementSection.subtitle}
+              {t("achievements.subtitle")}
             </p>
           </div>
           <div className="achievement-cards-div">
-            {achievementSection.achievementsCards.map((card, i) => {
+            {achievementSection.achievementsCards.map((card) => {
               return (
                 <AchievementCard
-                  key={i}
+                  key={card.id}
                   cardInfo={{
-                    title: card.title,
-                    description: card.subtitle,
+                    title: t(`achievements.items.${card.id}.title`),
+                    description: t(`achievements.items.${card.id}.subtitle`),
                     image: card.image,
                     imageAlt: card.imageAlt,
-                    footer: card.footerLink
+                    footer: card.footerLink.map((link) => ({
+                      name: t(`achievements.items.${card.id}.links.${link.id}` as ParseKeys),
+                      url: link.url,
+                    }))
                   }}
                 />
               );

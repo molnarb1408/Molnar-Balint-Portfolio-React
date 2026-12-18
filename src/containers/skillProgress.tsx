@@ -1,22 +1,24 @@
 import { illustration, techStack } from "../portfolio.tsx";
 import { Fade } from "react-awesome-reveal";
+import { useTranslation } from "react-i18next";
 import Build from "../assets/lottie/build.json";
 import DisplayLottie from "../components/DisplayLottie.tsx";
 
 export default function StackProgress() {
+  const { t } = useTranslation();
   if (techStack.viewSkillBars) {
     return (
       <Fade direction="up" duration={500} triggerOnce>
         <div className="skills-container">
           <div className="skills-bar">
-            <h1 className="skills-heading">Fejlesztői ismeretek</h1>
+            <h1 className="skills-heading">{t("stack.title")}</h1>
             {techStack.experience.map((exp, i) => {
               const progressStyle = {
                 width: exp.progressPercentage
               };
               return (
                 <div key={i} className="skill">
-                  <p>{exp.Stack}</p>
+                  <p>{t(`stack.items.${exp.id}`)}</p>
                   <div className="meter">
                     <span style={progressStyle}></span>
                   </div>

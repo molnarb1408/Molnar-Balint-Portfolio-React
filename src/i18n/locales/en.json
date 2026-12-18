@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "title": "Bálint Molnár - Portfolio",
+    "description": "Personal portfolio website of Bálint Molnár",
+    "ogDescription": "Portfolio website of Bálint Molnár"
+  },
+  "person": {
+    "name": "Bálint Molnár"
+  },
+  "language": {
+    "label": "Language",
+    "hu": "Magyar",
+    "en": "English"
+  },
+  "ui": {
+    "goToTop": "Go to top"
+  },
+  "nav": {
+    "skills": "My Skills",
+    "experience": "Work Experience",
+    "achievements": "Achievements",
+    "resume": "Resume",
+    "github": "GitHub",
+    "contact": "Contact Me"
+  },
+  "greeting": {
+    "title": "Hi, I'm Bálint!",
+    "subTitle": "My name is Bálint Molnár, and welcome to my portfolio! I am a precise and dedicated developer who gladly takes responsibility for a project's entire lifecycle, from planning through to final release. On the frontend I work confidently with HTML, CSS, Bootstrap, JavaScript, Angular, React and Vite, while on the backend and data side my toolkit includes Java, Swing, JavaFX, Maven, Python, as well as SQL and NoSQL databases. I also have several years of hands-on experience in indie game development (Python/Ren'Py, Godot), where I carried the whole development process from the initial concept all the way to release on Steam and itch.io.",
+    "contactButton": "contact me",
+    "resumeHu": "Resume HU",
+    "resumeEn": "Resume EN"
+  },
+  "skills": {
+    "title": "My Skills:",
+    "subTitle": "As a developer, I consider continuous learning and adaptability especially important. To prove it, I chose a technology that was new to me, React + Vite, for this portfolio site, showing that I am open to quickly picking up new tools and to constant self-improvement.",
+    "items": [
+      "⚡ Designing and optimizing modern UI/UX interfaces",
+      "⚡ Implementing SEO optimization for websites",
+      "⚡ Designing and developing Java applications",
+      "⚡ Database management with SQL - NoSQL technologies",
+      "⚡ Designing complex, responsive UI/UX systems for video games"
+    ]
+  },
+  "stack": {
+    "title": "Development Skills",
+    "items": {
+      "frontend": "Frontend/Design",
+      "backend": "Backend",
+      "programming": "Programming"
+    }
+  },
+  "education": {
+    "title": "Education",
+    "items": {
+      "pte": {
+        "schoolName": "University of Pécs",
+        "subHeader": "Finance and Accounting",
+        "duration": "September 2019 - June 2022",
+        "desc": "Winner of the MNB Excellence Scholarship",
+        "bullets": [
+          "Bachelor's degree completed with outstanding grades"
+        ]
+      },
+      "jurideco": {
+        "schoolName": "University of Pécs - JURIDECO Zrt.",
+        "subHeader": "Certified Business Accountant",
+        "duration": "September 2019 - June 2022",
+        "desc": "Earned the Certified Business Accountant qualification successfully, alongside my university studies",
+        "bullets": [
+          "Official Certified Business Accountant certificate"
+        ]
+      },
+      "tinodi": {
+        "schoolName": "Tinódi Gymnasium, Sárvár",
+        "subHeader": "ECL: Advanced English C1 Complex",
+        "duration": "November 2019",
+        "desc": "Earned the Advanced English C1 Complex language certificate",
+        "bullets": [
+          "European Consortium for the Certificate of Attainment in Modern Languages (ECL), English C1 Complex language exam"
+        ]
+      },
+      "savaria": {
+        "schoolName": "Vas County SZC Savaria Technical School",
+        "subHeader": "OKJ: Logistics Administrator + School-Leaving Exam",
+        "duration": "September 2014 - May 2019",
+        "desc": "Earned the OKJ vocational qualification in logistics administration and commercial studies",
+        "bullets": [
+          "School-leaving exam passed with top grades, and OKJ vocational qualification earned with outstanding (5*) results"
+        ]
+      }
+    }
+  },
+  "experience": {
+    "title": "Work Experience",
+    "items": {
+      "aphyra": {
+        "role": "Software Developer",
+        "date": "January 2025 – August 2026",
+        "desc": "Developing a full-scale indie video game as a solo developer, covering the entire development lifecycle.",
+        "bullets": [
+          "Development, testing, bug fixing, building, managing the localization pipeline",
+          "Setting up and maintaining the CI/CD pipeline",
+          "Designing complex, responsive, player-friendly UI/UX systems",
+          "Implementing UI, state management, input, transitions, audio and timing",
+          "Modular, maintainable code, reusable components, naming conventions",
+          "Managing the multimedia pipeline (images, animations, audio, video)",
+          "Cross-platform mindset, optimizing for PC / Mobile and Steam Deck",
+          "Iterating based on A/B testing and user feedback"
+        ]
+      },
+      "greensense": {
+        "role": "Corporate (Full-Stack) Website Development",
+        "date": "July 2024 – April 2025",
+        "desc": "On behalf of GreenSense Consulting, I built the official 'GreenSense.hu' website.",
+        "bullets": [
+          "Technologies (Stack): HTML5, CSS3, Bootstrap, JavaScript, PHP, Hosting: RackForest",
+          "Informative design that meets modern standards",
+          "Clear visual hierarchy",
+          "Responsive, mobile-friendly design",
+          "Optimized images (WebP)",
+          "Consistent color palette, typography and spacing",
+          "Fast initial page load",
+          "Contact / lead forms",
+          "SEO optimization",
+          "A/B testing",
+          "Custom server configuration for stable and fast performance"
+        ]
+      },
+      "autoliv": {
+        "role": "Logistics Specialist",
+        "date": "2024-01 – 2024-05",
+        "desc": "I worked as a logistics specialist at the Autoliv Kft. site in Sopronkövesd, in the automotive supplier sector.",
+        "bullets": [
+          "Proven ability to learn quickly and adapt to new situations",
+          "Excellent communication skills, both written and spoken"
+        ]
+      },
+      "provertha": {
+        "role": "Escalation Manager (logistics - automotive)",
+        "date": "2023-04 – 2023-12",
+        "desc": "I held a managerial position in the automotive logistics field.",
+        "bullets": [
+          "I boosted performance by tracking daily activities and mentoring team members.",
+          "I successfully completed numerous tasks within the set deadlines.",
+          "I improved customer satisfaction by resolving disputes quickly, communicating continuously and delivering a high standard of service."
+        ]
+      },
+      "ey": {
+        "role": "Junior Tax Advisor",
+        "date": "2022-12 – 2023-03",
+        "desc": "I worked as a Junior Tax Advisor at one of the leading multinational companies of the financial services 'BIG4'.",
+        "bullets": [
+          "I monitored projects to make sure they complied with legal and regulatory requirements.",
+          "I prepared detailed reports on compliance indicators, keeping senior management informed about key trends and areas needing improvement."
+        ]
+      },
+      "proitcon": {
+        "role": "Financial Specialist (University Work)",
+        "date": "2022-01 – 2022-09",
+        "desc": "As part of a university work placement, I took part in cross-company projects as a financial specialist.",
+        "bullets": [
+          "I collaborated with professionals from different companies to reach project goals on time and within budget.",
+          "I increased customer satisfaction through proactive problem solving and effective complaint handling.",
+          "I actively helped to expand the professional network through the available social media platforms."
+        ]
+      },
+      "flex": {
+        "role": "Interpreter – English Interpreter (Student Job)",
+        "date": "2019-05 – 2019-08",
+        "desc": "In a student job, I supported communication between business partners as an English interpreter.",
+        "bullets": [
+          "I enabled clear communication between business partners by translating complex technical jargon into plain language.",
+          "I improved client communication with accurate and timely interpreting services during meetings and conferences."
+        ]
+      },
+      "galambos": {
+        "role": "Logistics Administrator (Intern)",
+        "date": "2017-09 – 2018-06",
+        "desc": "As an intern, I carried out logistics administrator tasks at the Vép site.",
+        "bullets": [
+          "I kept detailed records of shipments, tracking their progress from order placement to final delivery."
+        ]
+      },
+      "saga": {
+        "role": "Logistics Administrator (Intern)",
+        "date": "2016-06 – 2016-08",
+        "desc": "As an intern, I took part in warehouse organization tasks at the Sárvár site.",
+        "bullets": [
+          "I worked on improving warehouse organization by maintaining a clear labeling system and an efficient storage layout."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "title": "My Larger Projects",
+    "subtitle": "SOME PROJECTS COMMISSIONED BY COMPANIES, AS WELL AS MY OWN CREATIONS",
+    "items": {
+      "fmd": {
+        "desc": "A visual novel published by Aphyra Games, developed with the Python / Ren'Py engine and available on Steam and itch.io. I held a full-scope developer role and also delivered: Story, Gameplay, UI/UX, Graphic/Visual design, Composer, Marketing, Social Media, CI/CD, etc. I drove the release process, optimized an image asset pipeline of several thousand items, and handled brand and presentation management (press kit, style guide). The game was also featured in 80.lv magazine, among others.",
+        "links": {
+          "website": "Website",
+          "steam": "Steam",
+          "itch": "Itch.io"
+        }
+      },
+      "greensense": {
+        "desc": "GreenSense Consulting offers trainings, workshops, lectures and other programs on sustainability and ESG topics. The company is committed to making sustainability an integral part of corporate culture. Their goal is to help partners reach their ESG goals and commitments. In the name of that goal, a website focused on sustainability as much as possible was created.",
+        "links": {
+          "website": "Open Website"
+        }
+      },
+      "bossRush": {
+        "desc": "I built my first larger project in Angular, a turn-based game. I wrote all of the code myself and designed the simple architecture, including the relationships between components and the game's backend logic. I created this project only four months after I started programming for the first time in my life. Although the code needs a lot of refactoring, I am proud that I was able to build a more complex project.",
+        "links": {
+          "play": "Launch Game"
+        }
+      }
+    }
+  },
+  "achievements": {
+    "title": "Achievements and Certificates 🏆 ",
+    "subtitle": "Achievements, certificates and awards that I have earned and am proud of!",
+    "items": {
+      "mnb": {
+        "title": "Magyar Nemzeti Bank - Excellence Scholarship",
+        "subtitle": "Successfully earned the MNB Excellence Scholarship for outstanding academic performance!",
+        "links": {
+          "scholarship": "Scholarship",
+          "call": "Call for Applications"
+        }
+      },
+      "ruanderFrontend": {
+        "title": "Ruander - Frontend Developer",
+        "subtitle": "Successfully completed the Frontend Developer course with an outstanding 5* result!",
+        "links": {
+          "call": "Course Page"
+        }
+      },
+      "ruanderBackend": {
+        "title": "Ruander - Backend Developer",
+        "subtitle": "Successfully completed the Java Backend Developer course with an outstanding 5* result!!",
+        "links": {
+          "call": "Course Page"
+        }
+      }
+    }
+  },
+  "github": {
+    "title": "GitHub - Public Projects",
+    "moreProjects": "More Projects"
+  },
+  "resume": {
+    "title": "Resume",
+    "subtitle": "Download my resume!"
+  },
+  "contact": {
+    "title": "Contact Me ☎️",
+    "profileTitle": "Contact Me",
+    "subtitle": "For any project, job opportunity or other question, feel free to get in touch!",
+    "openToWork": "Open to job offers: {{answer}}",
+    "yes": "Yes!",
+    "no": "No!"
+  },
+  "footer": {
+    "rights": "© {{year}} $t(person.name) – All rights reserved."
+  }
+}

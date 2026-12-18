@@ -1,9 +1,12 @@
+import { useTranslation } from "react-i18next";
 import ToggleSwitch from "./ToggleSwitch.tsx";
+import LanguageSwitcher from "./LanguageSwitcher.tsx";
 import { useHeadroom } from "../hooks/useHeadroom.tsx";
 import { useStyle } from "../hooks/useStyle.tsx";
-import { greeting, workExperiences, skillsSection, openSource, achievementSection, resumeSection } from "../portfolio.tsx";
+import { workExperiences, skillsSection, openSource, achievementSection, resumeSection } from "../portfolio.tsx";
 
 function Header() {
+  const { t } = useTranslation();
   const visible = useHeadroom(50); // 50px után kezd reagálni
   const { isDark } = useStyle();
   const viewExperience: boolean = workExperiences.display;
@@ -25,7 +28,7 @@ function Header() {
       <header className={isDark ? "dark-menu header" : "header"}>
         <a href="/" className="logo">
           <span className="grey-color"> &lt;</span>
-          <span className="logo-name">{greeting.username}</span>
+          <span className="logo-name">{t("person.name")}</span>
           <span className="grey-color">/&gt;</span>
         </a>
         <input className="menu-btn" type="checkbox" id="menu-btn" />
@@ -39,31 +42,34 @@ function Header() {
         <ul className={isDark ? "dark-menu menu" : "menu"}>
           {viewSkills && (
             <li>
-              <a href="#skills">Képességeim</a>
+              <a href="#skills">{t("nav.skills")}</a>
             </li>
           )}
           {viewExperience && (
             <li>
-              <a href="#experience">Munka Tapasztalat</a>
+              <a href="#experience">{t("nav.experience")}</a>
             </li>
           )}
           {viewAchievement && (
             <li>
-              <a href="#achievements">Eredmények</a>
+              <a href="#achievements">{t("nav.achievements")}</a>
             </li>
           )}
           {viewResume && (
             <li>
-              <a href="#resume">Önéletrajz</a>
+              <a href="#resume">{t("nav.resume")}</a>
             </li>
           )}
           {viewOpenSource && (
             <li>
-              <a href="#opensource">Github</a>
+              <a href="#opensource">{t("nav.github")}</a>
             </li>
           )}
           <li>
-            <a href="#contact">Elérhetőségem</a>
+            <a href="#contact">{t("nav.contact")}</a>
+          </li>
+          <li className="lang-switch-item">
+            <LanguageSwitcher />
           </li>
           <li>
             <a>
